@@ -36,6 +36,9 @@ Terms specific to Corum Clear Dispense (CCD) and the pharmacy domain. Read this 
 | **eRx API** | The external eRx service/API referenced by CPR-61. The provider, API product, and exact meaning of “eRx” are [To be defined] from the ticket or service documentation. |
 | **BESTMED** | Corum's integration partner whose medication-management system connects to CCD through the LOTS_MMS interface database. |
 | **LOTS_MMS** | The interface database through which integrated systems such as BESTMED read facility, ward and patient data from the dispense system. |
+| **ScriptARC** | A Corum product in the Dispense line (sold as "ScriptARC License & Support"), currently used by 44 sites. Functional description and CCD integration approach are [To be defined]. |
+| **Xumi Dispense** | The Xumi dispense system, to which the CCD build of ScriptARC may be repurposed. Product definition is [To be defined]. |
+| **ARR** | Annual recurring revenue — the yearly licence and support revenue per site. |
 | **YourRef** | The identifier a row in the LOTS_MMS interface carries for the matching record in the dispense system (for example a ward or patient). Unique within one pharmacy, not across pharmacies. |
 | **[Term]** | [To be defined] |
 

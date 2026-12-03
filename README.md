@@ -36,6 +36,8 @@ product-development-ccd/
 
 [eRx API Integration (CPR-61)](project-erx-api-integration/).
 [CPR-98](project-cpr-98/).
+[ScriptARC on CCD (CPR number to be added)](project-scriptarc-ccd/).
+[ScriptARC on Xumi Dispense (CPR number to be added)](project-scriptarc-xumi/).
 
 ## Known Gaps (as of 2026-09-23)
 

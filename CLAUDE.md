@@ -15,6 +15,8 @@ product-development-ccd/
 │   └── design-system.md             ← [Not yet created] CCD-specific component-level visual rulebook — see writing-standards/design-system-template.md
 ├── strategy/                        ← CCD-scoped strategy docs
 │   └── ccd-team.md                  ← Owner short-name → full name/role mapping, used by the roadmap scratchpad
+├── release-notes/                   ← Customer-facing release notes per CCD version (.docx/.pdf, plus .md source for new ones)
+├── user-guides/                     ← Customer-facing user guides (.docx/.pdf)
 ├── terminology-dictionary/
 │   └── ccd-terms.md                 ← Read before writing any document
 ├── writing-standards/                ← Templates — read the matching one before writing any doc
@@ -74,6 +76,8 @@ Two templates also exist for larger strategic work: `writing-standards/business-
 - GTM brief: `gtm/[project-name]-gtm-brief.md`
 - GTM plan: `gtm/[project-name]-gtm-plan.md`
 - Design HTML: `design/design-preview-[name].html`
+- Release notes: `release-notes/ccd-release-notes-[version].md` (and `.docx`/`.pdf`); Corum-branded per `design-system/brand.md`, with ADO IDs kept out of the customer-facing text
+- User guides: `user-guides/`, one `.docx` and `.pdf` per guide
 
 ## Boundary with the CCD Codebase — do not mix these up
 
