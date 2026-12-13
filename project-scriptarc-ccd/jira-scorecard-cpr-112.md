@@ -1,10 +1,10 @@
 > **Last updated:** 2026-12-04
 > **Owner:** Rae (Product Manager)
-> **Status:** Draft — CPR number to be added; rename this file to `jira-scorecard-cpr-[number].md` once known
+> **Status:** Uploaded to CPR-112 on 2026-12-04
 
-# JIRA Score Card: CPR-[##] ScriptARC on CCD
+# JIRA Score Card: CPR-112 ScriptARC on CCD
 
-The score card values for CPR-[##] ([link to be added](https://corumhealth.atlassian.net/browse/CPR-##)). Each text field is limited to 255 characters in JIRA. This summary is condensed from the [business case](business-case-scriptarc-ccd.md).
+The score card values for CPR-112 ([link](https://corumhealth.atlassian.net/browse/CPR-112)). Each text field is limited to 255 characters in JIRA. This summary is condensed from the [business case](business-case-scriptarc-ccd.md).
 
 | Field | Value |
 |---|---|
@@ -20,4 +20,4 @@ The score card values for CPR-[##] ([link to be added](https://corumhealth.atlas
 | Challenges / Risks | QA pending and could extend the 1 week left; one developer dependency; 8 sites not confirmed as contracted; CCD per-site ARR may differ from the average; Xumi reuse unassessed. |
 | Revenue Confidence | **60** *(estimate: sites are waiting but not yet confirmed as contracted; Rae to adjust)* |
 | Overall Verdict | **Positive** |
-| Financial Value | **Revenue Growth** — new ScriptARC ARR from CCD sites; confirm this JIRA dropdown value. |
+| Financial Value | **Net New** — new ScriptARC ARR from CCD sites. |

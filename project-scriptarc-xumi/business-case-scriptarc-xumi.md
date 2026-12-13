@@ -28,9 +28,9 @@ Once the CCD implementation is released, repurpose it for Xumi Dispense. Scope, 
 
 ## Customer / Market
 
-**Target customer:** Xumi Dispense sites that want ScriptARC. Number and names are [To be defined].
+**Target customer:** Xumi Dispense sites that want ScriptARC. Planning assumption: 20 sites (not yet validated); names are [To be defined].
 
-**Scale / risk if not done:** Not yet quantified. For illustration only, each new site at the portfolio average adds about $646.82 ARR (existing per-site range $577.32–$769.80). Ten sites, for example, would be about $6,468; this is not a forecast.
+**Scale / risk if not done:** Planning assumption of 20 sites, not yet validated. At the portfolio average of $646.82 ARR per site (existing range $577.32–$769.80), that is an estimated **$12,936 ARR** ($1,078 per month), range $11,546–$15,396.
 
 **Alternatives customers have:** [To be defined].
 
@@ -75,14 +75,14 @@ Once the CCD implementation is released, repurpose it for Xumi Dispense. Scope, 
 
 **Confidence:** Low — site demand and effort are not yet known.
 
-New ScriptARC ARR from Xumi Dispense sites at roughly the existing per-site average, with lower build cost than a fresh integration. Quantify once interested sites are confirmed.
+Estimated $12,936 ARR ($1,078 per month) from an assumed 20 Xumi sites at the existing per-site average, with lower build cost than a fresh integration. Revise once interested sites are confirmed.
 
 ---
 
 ## Key Success Metrics
 
-- Number of Xumi sites live on ScriptARC: target [To be defined].
-- Xumi ARR: target [To be defined], benchmarked against $646.82 per site.
+- Xumi sites live on ScriptARC: target 20 (assumption, to be validated).
+- Xumi ARR: target about $12,936, benchmarked at $646.82 per site.
 - Share of the CCD build reused: target [To be defined].
 
 ---
