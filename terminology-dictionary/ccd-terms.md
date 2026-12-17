@@ -54,4 +54,8 @@ Terms specific to Corum Clear Dispense (CCD) and the pharmacy domain. Read this 
 | **HI conformance profile** | The versioned set of requirements (for example 4.0) a software system must pass the Agency's testing against to connect to the HI Service. |
 | **HI Service Conformance Register** | The Agency's published list of software systems, versions and HI conformance profiles registered for connection to the HI Service. |
 | **Profile sunset** | The date after which a system registered under an HI conformance profile is no longer permitted to connect to the HI Service. |
+| **My Health Record** | The national digital health record system operated by the Agency. Systems that connect to it must meet the My Health Record security conformance profile. |
+| **Security conformance profile** | The Agency's document DH-4187:2025, *My Health Record Connecting Systems Security Conformance Profile* (v1.0.1). It sets Mandatory, Conditional and Recommended security requirements, each with an ID of the form SEC-nnnn. |
+| **MFA** | Multi-factor authentication — signing in with a second proof of identity (for example a code from an authenticator app on the user's phone) in addition to the password. |
+| **Session timeout** | The automatic log-off, or demand for re-authentication, of a signed-in staff member after a period of inactivity. In CCD this is the password auto-log-off setting. |
 | **[Term]** | [To be defined] |

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Wireframe — My Health Record Security Conformance (low fidelity)</title>
+<style>
+  body{font:14px/1.4 Arial,sans-serif;background:#eee;color:#222;margin:0;padding:24px}
+  h1{font-size:18px;margin:0 0 4px} p.note{color:#666;margin:0 0 20px}
+  .row{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  .screen{background:#fff;border:2px solid #555;width:380px;padding:0}
+  .screen h2{font-size:13px;margin:0;padding:8px 12px;background:#ccc;border-bottom:2px solid #555}
+  .body{padding:14px}
+  .cap{font-size:12px;color:#555;margin:6px 0 0;width:380px}
+  label{display:block;margin:10px 0 3px;font-weight:bold;font-size:12px}
+  .box{border:1px solid #888;padding:6px 8px;background:#fafafa;min-height:18px}
+  .btn{display:inline-block;border:1px solid #444;padding:6px 14px;margin:12px 6px 0 0;background:#ddd}
+  .btn.primary{background:#bbb;font-weight:bold}
+  .qr{width:110px;height:110px;border:2px dashed #666;display:flex;align-items:center;justify-content:center;color:#666;margin:8px 0}
+  .err{color:#a00;font-size:12px;margin-top:6px}
+  .tag{display:inline-block;font-size:11px;border:1px solid #888;padding:0 5px;margin-left:6px;color:#555}
+  table{border-collapse:collapse;width:100%;font-size:12px} td,th{border:1px solid #999;padding:4px 6px;text-align:left}
+</style>
+</head>
+<body>
+<h1>My Health Record Security Conformance — wireframe</h1>
+<p class="note">Low fidelity. Screens support UC-MHR-001 (SEC-0081 session timeout, SEC-0271 MFA). Layout only; wording and visuals are not final.</p>
+
+<div class="row">
+
+  <div>
+    <div class="screen">
+      <h2>1. Staff maintenance — MFA <span class="tag">administrator</span></h2>
+      <div class="body">
+        <label>Staff member</label><div class="box">Jane Smith (Pharmacist)</div>
+        <label>MFA setting</label>
+        <div class="box">( ) Not set &nbsp; (•) All sign-ins &nbsp; ( ) My Health Record only</div>
+        <label>Authenticator app set-up</label>
+        <div class="qr">QR code</div>
+        <div class="box">Enter 6-digit code to confirm: [ ______ ]</div>
+        <span class="btn primary">Save</span><span class="btn">Reset MFA</span><span class="btn">Cancel</span>
+        <div class="err">Reset MFA is logged (who, when).</div>
+      </div>
+    </div>
+    <p class="cap">Administrator sets up or resets MFA for each staff member. "Not set" leaves sign-in exactly as today.</p>
+  </div>
+
+  <div>
+    <div class="screen">
+      <h2>2. Sign in — code prompt</h2>
+      <div class="body">
+        <label>User</label><div class="box">Jane Smith</div>
+        <label>Password</label><div class="box">••••••••</div>
+        <label>Authenticator code</label><div class="box">[ ______ ]</div>
+        <span class="btn primary">Sign in</span><span class="btn">Cancel</span>
+        <div class="err">Incorrect or expired code. Try again. (does not say which factor failed)</div>
+      </div>
+    </div>
+    <p class="cap">Shown after the password when MFA applies. For "My Health Record only", shown when opening My Health Record.</p>
+  </div>
+
+  <div>
+    <div class="screen">
+      <h2>3. Session timeout — re-authenticate</h2>
+      <div class="body">
+        <p>You were signed out after a period of inactivity.</p>
+        <label>Password</label><div class="box">••••••••</div>
+        <label>Authenticator code <span class="tag">if MFA applies</span></label><div class="box">[ ______ ]</div>
+        <span class="btn primary">Continue</span><span class="btn">Sign out</span>
+      </div>
+    </div>
+    <p class="cap">Appears after the inactivity period. Which factors are re-asked is an open decision.</p>
+  </div>
+
+  <div>
+    <div class="screen">
+      <h2>4. Pharmacy security settings</h2>
+      <div class="body">
+        <label>MFA</label><div class="box">[x] Enabled for this pharmacy</div>
+        <label>Ask for MFA code</label><div class="box">Every sign-in ▾ &nbsp;(or every N hours / days)</div>
+        <label>Inactivity period before log-off</label><div class="box">15 minutes ▾ &nbsp;(maximum 2 hours)</div>
+        <span class="btn primary">Save</span><span class="btn">Cancel</span>
+        <div class="err">Values above 2 hours are refused.</div>
+      </div>
+    </div>
+    <p class="cap">Pharmacy-level settings: MFA on/off and frequency (SEC-0271), inactivity period (SEC-0081). Default 15 minutes.</p>
+  </div>
+
+</div>
+</body>
+</html>
